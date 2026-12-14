@@ -2,7 +2,7 @@ import java.awt.*;
 
 public class Nodo {
     private int x, y;
-    public static final int diametro=60;
+    public static final int diametro=35;
 
     public Nodo(int x, int y) {
         this.x = x;
